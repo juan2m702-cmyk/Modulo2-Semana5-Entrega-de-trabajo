@@ -1,0 +1,10 @@
+¿Cómo podrían las APIs ayudar a que las comunidades compartan información, reportes o alertas de manera organizada?
+
+RTA: Las Apis pueden ayudar mucho a las comunidades porque permiten compartir información más fácil. 
+Por ejemplo, una persona puede mandar una propuesta desde una página y el servidor la recibe. 
+También sirven para mostrar mensajes importantes o campañas en la web. Las Apis hacen que el cliente 
+y el servidor se puedan comunicar todo el tiempo, es como el intermediario. Eso ayuda a que la
+información llegue más rápido y organizada. Además, varias personas podrían enviar propuestas desde
+diferentes dispositivos. También puede ayudar a evitar confusiones o desinformación porque todo 
+pasa por el servidor. Pienso que son útiles para mejorar la comunicación y la participación en una 
+comunidad digital.

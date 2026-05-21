@@ -1,0 +1,14 @@
+ Crear una ruta POST:
+
+"app.post('/reporte', (req, res) => {
+  const mensaje = req.body.mensaje;
+  res.json({
+    estado: "Reporte recibido",
+    mensaje: mensaje
+  });
+});"
+
+
+En este caso es una ruta usa el método POST para recibir información enviada por el cliente. La ruta "/reporte" recibe un mensaje desde "req.body.mensaje" y responde con un objeto el JSON confirmando que el 
+reporte fue recibido "Reporte recibido". En una aplicación comunitaria podría servir para que los usuarios envíen reportes, sugerencias o avisos a la plataforma. Por ejemplo, reportar desinformación, 
+problemas de convivencia o propuestas para la comunidad y pues se va guardando las resupuestas. 
